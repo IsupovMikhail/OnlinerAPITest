@@ -39,4 +39,5 @@ public class RateValidator {
                 .body("$", hasKey("grow"))
                 .body("$", hasKey("scale"));
     }
+
 }

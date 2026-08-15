@@ -27,4 +27,5 @@ public class OnlinerTest {
         validator.validateHeadersSchema(currency);
         validator.validateKeys(currency);
     }
+
 }

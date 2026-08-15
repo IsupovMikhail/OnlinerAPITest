@@ -10,9 +10,11 @@
       "type": "string",
       "pattern": "^\\d+,\\d{4}$"
     },
+
     "grow": {
       "type": "integer"
     },
+
     "scale": {
       "type": "integer"
     }

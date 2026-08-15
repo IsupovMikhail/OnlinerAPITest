@@ -21,4 +21,5 @@ public class RateSteps {
                 .body("$", hasKey("scale"))
                 .extract().asString();
     }
+
 }
